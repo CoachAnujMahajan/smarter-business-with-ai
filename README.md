@@ -3,6 +3,8 @@
 
 # Smarter Business with AI
 
+<img src="cover.jpg" alt="Smarter Business with AI by Anuj Mahajan" width="260">
+
 ### Harnessing Artificial Intelligence for Smarter Growth
 
 **Anuj Mahajan**
@@ -94,4 +96,3 @@ Explore [TrendVisionz](https://trendvisionz.com/) for insights into business, te
 © Anuj Mahajan. All rights reserved.
 
 This repository serves as a bibliographic and informational record of the book. No permission is granted to reproduce, distribute or commercially exploit the manuscript without written authorisation.
-
