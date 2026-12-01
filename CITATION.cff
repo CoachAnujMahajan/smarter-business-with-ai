@@ -1,8 +1,10 @@
 
 cff-version: 1.2.0
-message: "If you reference this work, please use the preferred citation below."
+message: "If you reference this book, please use the preferred citation below."
 
 title: "Smarter Business with AI: Harnessing Artificial Intelligence for Smarter Growth"
+
+type: dataset
 
 authors:
   - family-names: Mahajan
@@ -10,6 +12,14 @@ authors:
     affiliation: "Nuteq Entertainment Pvt. Ltd."
 
 abstract: "An exploration of artificial intelligence, business transformation, innovation and growth strategies for small and medium-sized businesses."
+
+version: "1.0"
+
+date-released: 2026-12-01
+
+url: "https://zenodo.org/records/24720470"
+
+repository-code: "https://github.com/CoachAnujMahajan/smarter-business-with-ai"
 
 keywords:
   - Artificial Intelligence
@@ -23,9 +33,15 @@ keywords:
   - Leadership
 
 preferred-citation:
-  type: unpublished
+  type: book
   title: "Smarter Business with AI: Harnessing Artificial Intelligence for Smarter Growth"
   authors:
     - family-names: Mahajan
       given-names: Anuj
-  notes: "Unpublished manuscript. Formal publication pending."
+      affiliation: "Nuteq Entertainment Pvt. Ltd."
+  publisher:
+    name: "Nuteq Entertainment Pvt. Ltd."
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.24720470"
+  url: "https://zenodo.org/records/24720470"
