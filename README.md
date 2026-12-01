@@ -18,6 +18,12 @@ Artificial Intelligence | Business Strategy | Digital Transformation
 ![Format](https://img.shields.io/badge/Format-EPUB-2563eb)
 ![Copyright](https://img.shields.io/badge/Copyright-All_Rights_Reserved-2563eb)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24720470.svg)](https://doi.org/10.5281/zenodo.24720470)
+
+**Published: 1 December 2026 | Version 1.0 | Open Access**
+
+[![Download Free eBook](https://img.shields.io/badge/DOWNLOAD_FREE_EBOOK-2563eb?style=for-the-badge)](https://zenodo.org/records/24720470)
+
 </div>
 
 ---
@@ -56,8 +62,14 @@ It is intended for entrepreneurs, business leaders, managers and professionals s
 | Publisher | Nuteq Entertainment Pvt. Ltd. |
 | Language | English |
 | Format | EPUB |
-| Publication Date | Pending |
+| Publication Status | Published |
+| Publication Date | 1 December 2026 |
+| Version | 1.0 |
+| DOI | [10.5281/zenodo.24720470](https://doi.org/10.5281/zenodo.24720470) |
 | ISBN | Pending |
+| Repository | Zenodo |
+| Access | Open Access |
+| Copyright | All Rights Reserved |
 
 ---
 
@@ -73,11 +85,28 @@ He is the Managing Director of Nuteq Entertainment Pvt. Ltd. and Co-Founder of T
 
 ## Citation
 
-Provisional citation in APA 7th edition format:
+### APA 7th Edition
 
-Mahajan, A. (n.d.). *Smarter business with AI: Harnessing artificial intelligence for smarter growth* [Unpublished manuscript].
+Mahajan, A. (2026). *Smarter business with AI: Harnessing artificial intelligence for smarter growth*. Nuteq Entertainment Pvt. Ltd. https://doi.org/10.5281/zenodo.24720470
 
-The citation will be updated upon formal publication.
+### Persistent Publication Identifiers
+
+- Version-specific DOI: [10.5281/zenodo.24720470](https://doi.org/10.5281/zenodo.24720470)
+- All versions DOI: [10.5281/zenodo.24720469](https://doi.org/10.5281/zenodo.24720469)
+
+Machine-readable citation metadata is available in the CITATION.cff file.
+
+---
+
+<div align="center">
+
+## Read the Complete Book
+
+The complete eBook is freely accessible through its published Zenodo record.
+
+[![Access Published Book](https://img.shields.io/badge/ACCESS_PUBLISHED_BOOK-2563eb?style=for-the-badge)](https://zenodo.org/records/24720470)
+
+</div>
 
 ---
 
@@ -93,6 +122,10 @@ Explore [TrendVisionz](https://trendvisionz.com/) for insights into business, te
 
 ## Copyright
 
-© Anuj Mahajan. All rights reserved.
+© 2026 Anuj Mahajan. All rights reserved.
 
-This repository serves as a bibliographic and informational record of the book. No permission is granted to reproduce, distribute or commercially exploit the manuscript without written authorisation.
+Published by Nuteq Entertainment Pvt. Ltd.
+
+The book is freely available for reading and personal use through Zenodo. No permission is granted to reproduce, redistribute, adapt or commercially exploit the book without written authorisation, except as permitted by applicable law.
+
+This GitHub repository serves as a bibliographic and informational record of the published book. The complete EPUB is archived on Zenodo.
