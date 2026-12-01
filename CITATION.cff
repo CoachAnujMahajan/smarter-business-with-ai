@@ -1,0 +1,31 @@
+
+cff-version: 1.2.0
+message: "If you reference this work, please use the preferred citation below."
+
+title: "Smarter Business with AI: Harnessing Artificial Intelligence for Smarter Growth"
+
+authors:
+  - family-names: Mahajan
+    given-names: Anuj
+    affiliation: "Nuteq Entertainment Pvt. Ltd."
+
+abstract: "An exploration of artificial intelligence, business transformation, innovation and growth strategies for small and medium-sized businesses."
+
+keywords:
+  - Artificial Intelligence
+  - AI for Business
+  - Business Strategy
+  - Digital Transformation
+  - Business Growth
+  - Entrepreneurship
+  - Business Innovation
+  - Intelligent Automation
+  - Leadership
+
+preferred-citation:
+  type: unpublished
+  title: "Smarter Business with AI: Harnessing Artificial Intelligence for Smarter Growth"
+  authors:
+    - family-names: Mahajan
+      given-names: Anuj
+  notes: "Unpublished manuscript. Formal publication pending."
