@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Smarter Business with AI
@@ -66,7 +65,7 @@ It is intended for entrepreneurs, business leaders, managers and professionals s
 | Publication Date | 1 December 2026 |
 | Version | 1.0 |
 | DOI | [10.5281/zenodo.24720470](https://doi.org/10.5281/zenodo.24720470) |
-| ISBN | Pending |
+| ISBN | 978-81-185271-0-7 (Digital Edition) |
 | Repository | Zenodo |
 | Access | Open Access |
 | Copyright | All Rights Reserved |
@@ -93,6 +92,7 @@ Mahajan, A. (2026). *Smarter business with AI: Harnessing artificial intelligenc
 
 - Version-specific DOI: [10.5281/zenodo.24720470](https://doi.org/10.5281/zenodo.24720470)
 - All versions DOI: [10.5281/zenodo.24720469](https://doi.org/10.5281/zenodo.24720469)
+- ISBN (Digital Edition): 978-81-185271-0-7
 
 Machine-readable citation metadata is available in the CITATION.cff file.
 
